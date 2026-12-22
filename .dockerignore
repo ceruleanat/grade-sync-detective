@@ -1,0 +1,7 @@
+# grade-sync-detective/.dockerignore
+.venv
+**/__pycache__
+.pytest_cache
+tests
+requirements-dev.txt
+README.md

@@ -1,0 +1,5 @@
+# grade-sync-detective/requirements-dev.txt
+-r requirements.txt
+httpx==0.29.0
+playwright==1.66.1
+pytest==9.2.0
