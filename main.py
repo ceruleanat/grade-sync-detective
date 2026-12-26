@@ -1,5 +1,5 @@
 # grade-sync-detective/main.py
-"""Grade Sync Detective: a public demo that keeps nothing on the server."""
+"""Grade Sync Debugger: a public demo that keeps nothing on the server."""
 import json
 from pathlib import Path
 

@@ -1,4 +1,4 @@
-# Grade Sync Detective
+# Grade Sync Debugger
 
 Teachers grade in one system, and a nightly sync copies each grade to student records. Some grades never arrive.
 In this demo you pick a student, see which check stopped their grade, fix it and run the sync again.
